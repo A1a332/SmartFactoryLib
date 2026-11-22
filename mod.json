@@ -1,10 +1,10 @@
-{
+﻿{
   "name": "SmartFactoryLib",
   "mod_reference": "SmartFactoryLib",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "gameVersion": ">=502094",
   "friendlyName": "Smart Factory Lib",
-  "description": "Dedicated dependency library for Smart Factory. Holds shared content/assets (alien-tech markers, scatter items, etc.) so the main mod does not depend on third-party libraries such as RecipeCopier's MarcioCommonLibs. Content-only scaffold; assets are added here over time.",
+  "description": "Dedicated dependency library for Smart Factory: the pre-scanned collectible and resource-node databases (collectibles.json, resourcenodes.json) plus shared assets. Not standalone - installed automatically as a dependency of Smart Factory.",
   "authors": [
     "Monsue"
   ],

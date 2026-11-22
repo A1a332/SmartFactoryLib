@@ -1,11 +1,11 @@
-{
+﻿{
     "FileVersion": 3,
     "Version": 1,
-    "VersionName": "1.0.0",
-    "SemVersion": "1.0.0",
+    "VersionName": "1.0.2",
+    "SemVersion": "1.0.2",
     "GameVersion": ">=502094",
     "FriendlyName": "Smart Factory Lib",
-    "Description": "Dedicated dependency library for Smart Factory. Holds shared content/assets (alien-tech markers, scatter items, etc.) so the main mod does not depend on third-party libraries such as RecipeCopier's MarcioCommonLibs. Content-only scaffold; assets are added here over time.",
+    "Description": "Dedicated dependency library for Smart Factory: the pre-scanned collectible and resource-node databases (collectibles.json, resourcenodes.json) plus shared assets. Not standalone - installed automatically as a dependency of Smart Factory.",
     "Category": "Modding",
     "CreatedBy": "Monsue",
     "CreatedByURL": "",
